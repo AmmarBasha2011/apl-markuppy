@@ -3,7 +3,7 @@
  "package": "MarkupPy",
  "version": "1.0.0",
  "title": "مكتبة markuppy للغة APL",
- "description": "مكتبة MarkupPy للغة APL. كلمات عربية للغة APL تلف حزمة MarkupPy.",
+ "description": "توليد صفحات HTML وXML بأسماء عربية: بناء الوسوم ومعالجة الأخطاء.",
  "entry": "markuppy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
